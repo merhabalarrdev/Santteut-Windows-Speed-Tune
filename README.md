@@ -10,7 +10,6 @@
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-D4638C?logo=windows&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20한국어%20%7C%20TR-B5EAD7)
-![Open source](https://img.shields.io/badge/source-open-6CCBA5)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-FFD1DC)
 
 </div>
