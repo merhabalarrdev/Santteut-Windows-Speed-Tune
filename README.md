@@ -22,25 +22,18 @@
 
 ### ✨ 주요 기능
 
+- Windows 10과 Windows 11을 모두 지원해요.
 - Windows 서비스, 원격 분석, 광고, 기본 앱, 일부 AI 기능을 선택해 끌 수 있어요.
-- 항목별 현재 상태를 확인하고, PC에 따라 영향이 있을 수 있는 설정은 기본적으로 선택하지 않아요.
-- Windows 10과 11을 구분해 해당하는 옵션만 보여 줘요.
+- 항목별 현재 상태를 보여 주고, PC에 따라 영향이 있을 수 있는 설정은 기본적으로 선택하지 않아요.
 - 한국어, 영어, 터키어를 시스템 언어에 맞춰 표시해요.
 - 변경 전에 시스템 복원 지점을 만들 수 있어요.
-- 포터블 `.exe`와 설치 프로그램을 모두 제공해요.
 
-### 📥 다운로드 및 사용
+### 📥 실행 파일 및 사용 방법
 
-[**Releases**](../../releases)에서 파일을 받아 주세요.
+- `Santteut-Setup.exe`: 설치 프로그램이에요. 시작 메뉴와 바탕 화면에 바로 가기를 추가해요.
+- `Santteut.exe`: 설치 없이 바로 실행하는 포터블 버전이에요.
 
-- `Santteut-Setup.exe`: 시작 메뉴와 바탕 화면에 바로 가기를 추가하는 설치 프로그램
-- `Santteut.exe`: 설치 없이 실행하는 포터블 버전
-
-1. Santteut을 실행하고 끄고 싶은 항목을 선택해요.
-2. **“먼저 복원 지점 만들기”**를 켜고 **적용**을 눌러 주세요.
-3. 작업이 끝나면 PC를 다시 시작해 주세요.
-
-두 버전 모두 시스템 설정을 바꾸기 위해 관리자 권한을 요청해요.
+Santteut을 실행하고 끄고 싶은 항목을 선택해 주세요. **“먼저 복원 지점 만들기”**를 켠 뒤 **적용**을 누르고, 작업이 끝나면 PC를 다시 시작하면 돼요. 시스템 설정을 바꾸려면 관리자 권한이 필요해요.
 
 ### 🧹 정리할 수 있는 항목
 
@@ -51,20 +44,9 @@
 - 문제가 생기면 시스템 복원이나 `services.msc`를 이용해 설정을 되돌릴 수 있어요. 제거한 기본 앱은 Microsoft Store에서 다시 설치할 수 있고, OneDrive는 삭제되지 않아요.
 - 앱은 데이터를 수집하거나 전송하지 않으며 네트워크 코드도 포함하지 않아요. 위젯 구성 요소를 제거할 때는 Windows의 `winget`을 호출해요.
 - PowerShell, `reg.exe`, `sc.exe`를 사용해요. 드물게 보호된 정책 키를 쓰기 위해 SYSTEM 권한의 임시 작업을 만들었다가 바로 삭제해요.
-- 파일에 코드 서명이 없어 SmartScreen이나 백신이 경고할 수 있어요. 전체 소스 코드는 저장소에서 확인할 수 있습니다. 다운로드한 파일은 릴리스의 `SHA256SUMS.txt`와 비교하거나 [VirusTotal](https://www.virustotal.com)에서 검사할 수 있어요.
+- 파일에 코드 서명이 없어 SmartScreen이나 백신이 경고할 수 있어요. 전체 소스 코드는 이 저장소에서 확인할 수 있어요. 파일은 [VirusTotal](https://www.virustotal.com)에서 검사할 수도 있어요.
 
-```bat
-certutil -hashfile Santteut-Setup.exe SHA256
-```
-
-### 🔨 빌드 및 제거
-
-Windows에 포함된 컴파일러로 빌드할 수 있어요.
-
-```bat
-build.bat
-build-installer.bat
-```
+### 🗑️ 제거
 
 설치 버전은 *설정 → 앱 → 설치된 앱 → Santteut → 제거*에서 지워 주세요. 포터블 버전은 `Santteut.exe` 파일을 삭제하면 돼요.
 
@@ -79,21 +61,22 @@ build-installer.bat
 
 ### Features
 
+- Supports both Windows 10 and Windows 11.
 - Review Windows services, telemetry, ads, built-in apps and some AI features.
 - See the current state of each option. Items that may affect some PCs are unchecked by default.
-- Windows 10 and 11 options are shown where they apply.
-- Korean, English and Turkish are selected from your system language.
+- Korean, English and Turkish are selected based on your system language.
 - Create a System Restore point before applying changes.
-- Choose the portable `.exe` or the installer.
 
-### Download and use
+### Run Santteut
 
-Get the latest files from [**Releases**](../../releases).
+- `Santteut-Setup.exe`: installer that adds Start menu and desktop shortcuts.
+- `Santteut.exe`: portable version; no installation needed.
 
-- `Santteut-Setup.exe`: installer with Start menu and desktop shortcuts
-- `Santteut.exe`: portable version; no installation needed
+Run Santteut and choose the items you want to turn off. Leave **“Create a restore point first”** enabled, select **Apply**, and restart your PC when it’s done. Administrator permission is required to change system settings.
 
-Run Santteut, choose the items you want to turn off, leave **“Create a restore point first”** enabled, then select **Apply**. Restart your PC when it’s done. Both versions require administrator permission.
+### What it can change
+
+Services · Privacy and telemetry · Performance and gaming · Start menu and Widgets · Built-in apps · Windows 11 AI features
 
 ### Safety and transparency
 
@@ -101,18 +84,9 @@ You can use System Restore or `services.msc` to reverse changes. Built-in apps c
 
 The app doesn’t collect or send data and contains no network code. Removing Widgets calls Windows’ own `winget` tool. Santteut uses PowerShell, `reg.exe` and `sc.exe`; in rare cases it briefly creates and removes a scheduled task running as SYSTEM to write a protected policy key.
 
-The files are not code-signed, so SmartScreen or antivirus software may warn you. The source code is available in this repository. You can compare the download with `SHA256SUMS.txt` or scan it with [VirusTotal](https://www.virustotal.com).
+The files are not code-signed, so SmartScreen or antivirus software may warn you. The source code is available in this repository. You can also scan the files with [VirusTotal](https://www.virustotal.com).
 
-```bat
-certutil -hashfile Santteut-Setup.exe SHA256
-```
-
-### Build and uninstall
-
-```bat
-build.bat
-build-installer.bat
-```
+### Uninstall
 
 For the installer version, go to *Settings → Apps → Installed apps → Santteut → Uninstall*. For the portable version, delete `Santteut.exe`.
 
@@ -127,21 +101,22 @@ For the installer version, go to *Settings → Apps → Installed apps → Santt
 
 ### Özellikler
 
-- Windows servislerini, telemetriyi, reklamları, yerleşik uygulamaları ve bazı yapay zekâ özelliklerini gözden geçir.
-- Seçeneklerin mevcut durumunu gör. Bazı bilgisayarlarda sorun çıkarabilecek maddeler varsayılan olarak seçili değildir.
-- Windows 10 ve 11 için geçerli seçenekleri gösterir.
+- Hem Windows 10'u hem Windows 11'i destekler.
+- Windows servislerini, telemetriyi, reklamları, yerleşik uygulamaları ve bazı yapay zekâ özelliklerini gözden geçirebilirsin.
+- Her seçeneğin mevcut durumunu görebilirsin. Bazı bilgisayarlarda sorun çıkarabilecek maddeler varsayılan olarak seçili değildir.
 - Sistem diline göre Korece, Türkçe veya İngilizce açılır.
 - Değişikliklerden önce sistem geri yükleme noktası oluşturabilirsin.
-- Taşınabilir `.exe` veya kurulum dosyasını kullanabilirsin.
 
-### İndir ve kullan
+### Santteut'u çalıştır
 
-En güncel dosyaları [**Releases**](../../releases) sayfasından indir.
+- `Santteut-Setup.exe`: Başlat menüsüne ve masaüstüne kısayol ekleyen kurulum dosyası.
+- `Santteut.exe`: kurulum gerektirmeden çalışan taşınabilir sürüm.
 
-- `Santteut-Setup.exe`: Başlat menüsüne ve masaüstüne kısayol ekleyen kurulum dosyası
-- `Santteut.exe`: kurulum gerektirmeyen taşınabilir sürüm
+Santteut'u çalıştırıp kapatmak istediklerini seç. **“Önce geri yükleme noktası oluştur”** seçeneğini açık bırak, **Uygula**'ya bas ve işlem bitince bilgisayarı yeniden başlat. Sistem ayarlarını değiştirmek için yönetici izni gerekir.
 
-Santteut'u çalıştır, kapatmak istediklerini seç, **“Önce geri yükleme noktası oluştur”** seçeneğini açık bırak ve **Uygula**'ya bas. İşlem bitince bilgisayarı yeniden başlat. İki sürüm de yönetici izni ister.
+### Neleri değiştirebilir
+
+Servisler · Gizlilik ve telemetri · Performans ve oyun · Başlat menüsü ve Widgets · Yerleşik uygulamalar · Windows 11 AI özellikleri
 
 ### Güvenlik ve şeffaflık
 
@@ -149,18 +124,9 @@ Değişiklikleri Sistem Geri Yükleme veya `services.msc` ile geri alabilirsin. 
 
 Uygulama veri toplamaz veya göndermez, ağ kodu da içermez. Widgets kaldırılırken Windows'un kendi `winget` aracı çağrılır. Santteut PowerShell, `reg.exe` ve `sc.exe` kullanır. Nadiren korumalı bir politika anahtarı için SYSTEM olarak çalışan geçici bir görev oluşturup hemen siler.
 
-Dosyalar kod imzalı olmadığı için SmartScreen veya antivirüs uyarı gösterebilir. Kaynak kod bu depoda bulunur. İndirdiğin dosyanın hash değerini `SHA256SUMS.txt` ile karşılaştırabilir veya [VirusTotal](https://www.virustotal.com) ile tarayabilirsin.
+Dosyalar kod imzalı olmadığı için SmartScreen veya antivirüs uyarı gösterebilir. Kaynak kod bu depoda bulunur. Dosyaları [VirusTotal](https://www.virustotal.com) ile de tarayabilirsin.
 
-```bat
-certutil -hashfile Santteut-Setup.exe SHA256
-```
-
-### Derleme ve kaldırma
-
-```bat
-build.bat
-build-installer.bat
-```
+### Kaldırma
 
 Kurulum sürümünü *Ayarlar → Uygulamalar → Yüklü uygulamalar → Santteut → Kaldır* yoluyla kaldır. Taşınabilir sürüm için `Santteut.exe` dosyasını silmen yeterli.
 
@@ -170,6 +136,6 @@ Kurulum sürümünü *Ayarlar → Uygulamalar → Yüklü uygulamalar → Santte
 
 <div align="center">
 
-Developed by **Merhabalarr** · [github.com/merhabalarrdev](https://github.com/merhabalarrdev)
+Developed by **Merhabalarr**
 
 </div>
