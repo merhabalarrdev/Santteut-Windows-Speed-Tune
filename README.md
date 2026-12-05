@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.png" width="128" alt="Santteut icon">
+<img src="icon.png" width="128" alt="Santteut icon">
 
 # 산뜻 · Santteut
 
@@ -17,9 +17,6 @@
 [**English**](#en) · [**한국어**](#ko) · [**Türkçe**](#tr)
 
 </div>
-
-<!-- Add a screenshot here: docs/screenshot.png -->
-
 ---
 
 <a id="en"></a>
