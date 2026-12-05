@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon.png" width="128" alt="Santteut icon">
+<img src="Santteut.ico" width="128" alt="Santteut icon">
 
 # 산뜻 · Santteut
 
