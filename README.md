@@ -6,7 +6,7 @@
 
 # 산뜻 · Santteut
 
-**Windows'u biraz daha 가볍고 산뜻하게.**
+**윈도우를 조금 더 가볍고 산뜻하게.**
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-D4638C?logo=windows&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20한국어%20%7C%20TR-B5EAD7)
