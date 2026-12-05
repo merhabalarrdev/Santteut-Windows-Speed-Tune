@@ -10,7 +10,6 @@
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-D4638C?logo=windows&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20한국어%20%7C%20TR-B5EAD7)
-![Portable](https://img.shields.io/badge/no%20install%20needed-E6E6FA)
 ![Open source](https://img.shields.io/badge/source-open-6CCBA5)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-FFD1DC)
 
@@ -28,12 +27,11 @@
 - 한국어, 영어, 터키어를 시스템 언어에 맞춰 표시해요.
 - 변경 전에 시스템 복원 지점을 만들 수 있어요.
 
-### 📥 실행 파일 및 사용 방법
+### 📥 설치 및 사용 방법
 
-- `Santteut-Setup.exe`: 설치 프로그램이에요. 시작 메뉴와 바탕 화면에 바로 가기를 추가해요.
-- `Santteut.exe`: 설치 없이 바로 실행하는 포터블 버전이에요.
+`Santteut-Setup.exe`를 실행해 Santteut을 설치해 주세요. 설치 프로그램은 시작 메뉴와 바탕 화면에 바로 가기를 추가해요.
 
-Santteut을 실행하고 끄고 싶은 항목을 선택해 주세요. **“먼저 복원 지점 만들기”**를 켠 뒤 **적용**을 누르고, 작업이 끝나면 PC를 다시 시작하면 돼요. 시스템 설정을 바꾸려면 관리자 권한이 필요해요.
+앱을 실행하고 끄고 싶은 항목을 선택해 주세요. **“먼저 복원 지점 만들기”**를 켠 뒤 **적용**을 누르고, 작업이 끝나면 PC를 다시 시작하면 돼요. 시스템 설정을 바꾸려면 관리자 권한이 필요해요.
 
 ### 🧹 정리할 수 있는 항목
 
@@ -48,7 +46,7 @@ Santteut을 실행하고 끄고 싶은 항목을 선택해 주세요. **“먼�
 
 ### 🗑️ 제거
 
-설치 버전은 *설정 → 앱 → 설치된 앱 → Santteut → 제거*에서 지워 주세요. 포터블 버전은 `Santteut.exe` 파일을 삭제하면 돼요.
+*설정 → 앱 → 설치된 앱 → Santteut → 제거*에서 삭제할 수 있어요.
 
 ---
 
@@ -67,12 +65,11 @@ Santteut을 실행하고 끄고 싶은 항목을 선택해 주세요. **“먼�
 - Korean, English and Turkish are selected based on your system language.
 - Create a System Restore point before applying changes.
 
-### Run Santteut
+### Install and use
 
-- `Santteut-Setup.exe`: installer that adds Start menu and desktop shortcuts.
-- `Santteut.exe`: portable version; no installation needed.
+Run `Santteut-Setup.exe` to install Santteut. The installer adds shortcuts to the Start menu and desktop.
 
-Run Santteut and choose the items you want to turn off. Leave **“Create a restore point first”** enabled, select **Apply**, and restart your PC when it’s done. Administrator permission is required to change system settings.
+Open the app and choose the items you want to turn off. Leave **“Create a restore point first”** enabled, select **Apply**, and restart your PC when it’s done. Administrator permission is required to change system settings.
 
 ### What it can change
 
@@ -88,7 +85,7 @@ The files are not code-signed, so SmartScreen or antivirus software may warn you
 
 ### Uninstall
 
-For the installer version, go to *Settings → Apps → Installed apps → Santteut → Uninstall*. For the portable version, delete `Santteut.exe`.
+Go to *Settings → Apps → Installed apps → Santteut → Uninstall*.
 
 </details>
 
@@ -107,12 +104,11 @@ For the installer version, go to *Settings → Apps → Installed apps → Santt
 - Sistem diline göre Korece, Türkçe veya İngilizce açılır.
 - Değişikliklerden önce sistem geri yükleme noktası oluşturabilirsin.
 
-### Santteut'u çalıştır
+### Kurulum ve kullanım
 
-- `Santteut-Setup.exe`: Başlat menüsüne ve masaüstüne kısayol ekleyen kurulum dosyası.
-- `Santteut.exe`: kurulum gerektirmeden çalışan taşınabilir sürüm.
+Santteut'u kurmak için `Santteut-Setup.exe` dosyasını çalıştır. Kurulum programı Başlat menüsüne ve masaüstüne kısayol ekler.
 
-Santteut'u çalıştırıp kapatmak istediklerini seç. **“Önce geri yükleme noktası oluştur”** seçeneğini açık bırak, **Uygula**'ya bas ve işlem bitince bilgisayarı yeniden başlat. Sistem ayarlarını değiştirmek için yönetici izni gerekir.
+Uygulamayı açıp kapatmak istediklerini seç. **“Önce geri yükleme noktası oluştur”** seçeneğini açık bırak, **Uygula**'ya bas ve işlem bitince bilgisayarı yeniden başlat. Sistem ayarlarını değiştirmek için yönetici izni gerekir.
 
 ### Neleri değiştirebilir
 
@@ -128,7 +124,7 @@ Dosyalar kod imzalı olmadığı için SmartScreen veya antivirüs uyarı göste
 
 ### Kaldırma
 
-Kurulum sürümünü *Ayarlar → Uygulamalar → Yüklü uygulamalar → Santteut → Kaldır* yoluyla kaldır. Taşınabilir sürüm için `Santteut.exe` dosyasını silmen yeterli.
+*Ayalar → Uygulamalar → Yüklü uygulamalar → Santteut → Kaldır* yolunu izleyebilirsin.
 
 </details>
 
