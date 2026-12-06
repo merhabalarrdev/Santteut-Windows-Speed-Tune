@@ -30,7 +30,7 @@
 
 `Santteut-Setup.exe`를 실행해 Santteut을 설치해 주세요. 설치 프로그램은 시작 메뉴와 바탕 화면에 바로 가기를 추가해요.
 
-앱을 실행하고 끄고 싶은 항목을 선택해 주세요. **“먼저 복원 지점 만들기”**를 켠 뒤 **적용**을 누르고, 작업이 끝나면 PC를 다시 시작하면 돼요. 시스템 설정을 바꾸려면 관리자 권한이 필요해요.
+앱을 실행하고 끄고 싶은 항목을 선택해 주세요. **"먼저 복원 지점 만들기"**를 켠 뒤 **적용**을 누르고, 작업이 끝나면 PC를 다시 시작하면 돼요. 시스템 설정을 바꾸려면 관리자 권한이 필요해요.
 
 ### 🧹 정리할 수 있는 항목
 
@@ -46,6 +46,13 @@
 ### 🗑️ 제거
 
 *설정 → 앱 → 설치된 앱 → Santteut → 제거*에서 삭제할 수 있어요.
+
+### 📸 스크린샷
+
+<div align="center">
+<img src="screenshots/ko/santteut1.png" alt="Santteut 스크린샷 1" width="720">
+<img src="screenshots/ko/santteut2.png" alt="Santteut 스크린샷 2" width="720">
+</div>
 
 ---
 
@@ -68,7 +75,7 @@
 
 Run `Santteut-Setup.exe` to install Santteut. The installer adds shortcuts to the Start menu and desktop.
 
-Open the app and choose the items you want to turn off. Leave **“Create a restore point first”** enabled, select **Apply**, and restart your PC when it’s done. Administrator permission is required to change system settings.
+Open the app and choose the items you want to turn off. Leave **"Create a restore point first"** enabled, select **Apply**, and restart your PC when it's done. Administrator permission is required to change system settings.
 
 ### What it can change
 
@@ -78,13 +85,20 @@ Services · Privacy and telemetry · Performance and gaming · Start menu and Wi
 
 You can use System Restore or `services.msc` to reverse changes. Built-in apps can be reinstalled from the Microsoft Store. OneDrive is not uninstalled; only its automatic startup is disabled.
 
-The app doesn’t collect or send data and contains no network code. Removing Widgets calls Windows’ own `winget` tool. Santteut uses PowerShell, `reg.exe` and `sc.exe`; in rare cases it briefly creates and removes a scheduled task running as SYSTEM to write a protected policy key.
+The app doesn't collect or send data and contains no network code. Removing Widgets calls Windows' own `winget` tool. Santteut uses PowerShell, `reg.exe` and `sc.exe`; in rare cases it briefly creates and removes a scheduled task running as SYSTEM to write a protected policy key.
 
 The files are not code-signed, so SmartScreen or antivirus software may warn you. The source code is available in this repository. You can also scan the files with [VirusTotal](https://www.virustotal.com).
 
 ### Uninstall
 
 Go to *Settings → Apps → Installed apps → Santteut → Uninstall*.
+
+### 📸 Screenshots
+
+<div align="center">
+<img src="screenshots/en/santteut1.png" alt="Santteut screenshot 1" width="720">
+<img src="screenshots/en/santteut2.png" alt="Santteut screenshot 2" width="720">
+</div>
 
 </details>
 
@@ -107,7 +121,7 @@ Go to *Settings → Apps → Installed apps → Santteut → Uninstall*.
 
 Santteut'u kurmak için `Santteut-Setup.exe` dosyasını çalıştır. Kurulum programı Başlat menüsüne ve masaüstüne kısayol ekler.
 
-Uygulamayı açıp kapatmak istediklerini seç. **“Önce geri yükleme noktası oluştur”** seçeneğini açık bırak, **Uygula**'ya bas ve işlem bitince bilgisayarı yeniden başlat. Sistem ayarlarını değiştirmek için yönetici izni gerekir.
+Uygulamayı açıp kapatmak istediklerini seç. **"Önce geri yükleme noktası oluştur"** seçeneğini açık bırak, **Uygula**'ya bas ve işlem bitince bilgisayarı yeniden başlat. Sistem ayarlarını değiştirmek için yönetici izni gerekir.
 
 ### Neleri değiştirebilir
 
@@ -123,7 +137,14 @@ Dosyalar kod imzalı olmadığı için SmartScreen veya antivirüs uyarı göste
 
 ### Kaldırma
 
-*Ayalar → Uygulamalar → Yüklü uygulamalar → Santteut → Kaldır* yolunu izleyebilirsin.
+*Ayarlar → Uygulamalar → Yüklü uygulamalar → Santteut → Kaldır* yolunu izleyebilirsin.
+
+### 📸 Ekran görüntüleri
+
+<div align="center">
+<img src="screenshots/tr/santteut1.png" alt="Santteut ekran görüntüsü 1" width="720">
+<img src="screenshots/tr/santteut2.png" alt="Santteut ekran görüntüsü 2" width="720">
+</div>
 
 </details>
 
