@@ -41,7 +41,7 @@
 - 문제가 생기면 시스템 복원이나 `services.msc`를 이용해 설정을 되돌릴 수 있어요. 제거한 기본 앱은 Microsoft Store에서 다시 설치할 수 있고, OneDrive는 삭제되지 않아요.
 - 앱은 데이터를 수집하거나 전송하지 않으며 네트워크 코드도 포함하지 않아요. 위젯 구성 요소를 제거할 때는 Windows의 `winget`을 호출해요.
 - PowerShell, `reg.exe`, `sc.exe`를 사용해요. 드물게 보호된 정책 키를 쓰기 위해 SYSTEM 권한의 임시 작업을 만들었다가 바로 삭제해요.
-- 파일에 코드 서명이 없어 SmartScreen이나 백신이 경고할 수 있어요. 전체 소스 코드는 이 저장소에서 확인할 수 있어요. 파일은 [VirusTotal](https://www.virustotal.com)에서 검사할 수도 있어요.
+- 파일에 코드 서명이 없어 SmartScreen이나 백신이 경고할 수 있어요. 이 앱은 한국과 한국 문화에 대한 애정에서 시작됐어요 — 한국어도 조금씩 배우고 있답니다 😊 파일은 [VirusTotal](https://www.virustotal.com)에서 검사할 수도 있어요.
 
 ### 🗑️ 제거
 
@@ -87,7 +87,7 @@ You can use System Restore or `services.msc` to reverse changes. Built-in apps c
 
 The app doesn't collect or send data and contains no network code. Removing Widgets calls Windows' own `winget` tool. Santteut uses PowerShell, `reg.exe` and `sc.exe`; in rare cases it briefly creates and removes a scheduled task running as SYSTEM to write a protected policy key.
 
-The files are not code-signed, so SmartScreen or antivirus software may warn you. The source code is available in this repository. You can also scan the files with [VirusTotal](https://www.virustotal.com).
+The files are not code-signed, so SmartScreen or antivirus software may warn you. This project is a little personal — it grew out of my love for Korea and its culture. You can also scan the files with [VirusTotal](https://www.virustotal.com).
 
 ### Uninstall
 
@@ -133,7 +133,7 @@ Değişiklikleri Sistem Geri Yükleme veya `services.msc` ile geri alabilirsin. 
 
 Uygulama veri toplamaz veya göndermez, ağ kodu da içermez. Widgets kaldırılırken Windows'un kendi `winget` aracı çağrılır. Santteut PowerShell, `reg.exe` ve `sc.exe` kullanır. Nadiren korumalı bir politika anahtarı için SYSTEM olarak çalışan geçici bir görev oluşturup hemen siler.
 
-Dosyalar kod imzalı olmadığı için SmartScreen veya antivirüs uyarı gösterebilir. Kaynak kod bu depoda bulunur. Dosyaları [VirusTotal](https://www.virustotal.com) ile de tarayabilirsin.
+Dosyalar kod imzalı olmadığı için SmartScreen veya antivirüs uyarı gösterebilir. Açıkçası bu proje benim için biraz özel — Kore'ye ve Kore kültürüne duyduğum sevgiyle ortaya çıktı; biraz Korece de öğreniyorum. Dosyaları [VirusTotal](https://www.virustotal.com) ile de tarayabilirsin.
 
 ### Kaldırma
 
